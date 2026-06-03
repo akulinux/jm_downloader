@@ -3,3 +3,6 @@ __pycache__/
 output/
 temp/
 *.zip
+node_modules/
+package.json
+package-lock.json
