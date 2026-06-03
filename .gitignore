@@ -6,3 +6,11 @@ temp/
 node_modules/
 package.json
 package-lock.json
+
+# PyInstaller
+dist/
+build/
+build_release/
+release/
+*.spec
+*.exe
